@@ -416,11 +416,13 @@ export function Edit( props ) {
 					/>
 					{ enableCloseButton && (
 						<button
+							aria-label={ __( 'Close', 'light-modal-block' ) }
 							className="wp-block-cloudcatch-light-modal-block__close"
 							onClick={ close }
 							style={ { backgroundColor: closeBackgroundColor } }
 						>
 							<SVG
+								aria-hidden="true"
 								xmlns="http://www.w3.org/2000/svg"
 								width="14"
 								height="14"

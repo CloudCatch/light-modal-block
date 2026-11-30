@@ -2,6 +2,7 @@ import classNames from 'classnames';
 
 import { useBlockProps, useInnerBlocksProps } from '@wordpress/block-editor';
 import { SVG, Path } from '@wordpress/components';
+import { __ } from '@wordpress/i18n';
 
 export default function save( props ) {
 	const { attributes } = props;
@@ -52,6 +53,7 @@ export default function save( props ) {
 				/>
 				{ enableCloseButton && (
 					<button
+						aria-label={ __( 'Close', 'light-modal-block' ) }
 						className="wp-block-cloudcatch-light-modal-block__close"
 						style={ { backgroundColor: closeBackgroundColor } }
 					>
